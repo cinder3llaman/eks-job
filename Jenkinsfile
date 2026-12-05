@@ -37,7 +37,7 @@ pipeline {
             steps {
                 script {
                     gv.deployApp()
-                    sh 'kubectl create deploymet nginx-deployment --image=nginx'
+                    sh 'kubectl create deployment nginx-deployment --image=nginx'
                 }
             }
         }               
